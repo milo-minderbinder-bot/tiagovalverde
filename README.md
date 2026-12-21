@@ -42,6 +42,7 @@ Tools for myself, mostly built over the past year:
 - A **personal CRM** with a CLI and AI agent integration
 - A **personal finance tracker** with a CLI and AI agent integration
 - A **homelab** hosting all my personal apps
+- **Quick PWA prototypes** for testing ideas fast
 
 ## 🧰 Things I work with
 
@@ -50,6 +51,7 @@ Tools for myself, mostly built over the past year:
 - **Frontend:** TypeScript, React, Next.js, Angular, Ruby on Rails
 - **Cloud & delivery:** Azure, Docker, Kubernetes, Terraform, GitHub Actions, GitOps
 - **Homelab:** Linux, Docker, Traefik, Tailscale
+- **Networking, security & hosting:** networking, security workflows, hosting my own services and apps
 
 ## 📚 Off the clock
 
