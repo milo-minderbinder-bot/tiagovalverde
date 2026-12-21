@@ -53,6 +53,5 @@ Tools for myself, mostly built over the past year:
 
 ## 📚 Off the clock
 
-- 🚵 Racing the **Kelso MTB Series**, cyclocross, and the odd duathlon
-- 🪵 Woodworking, slowly
-- 📖 Tracking what I read on my **[reading list](https://www.tiagovalverde.com/reading-list)**
+- 🚵 **Mountain Biking & Cycling**
+- 🤖 **Having a blast building with AI Agents**
