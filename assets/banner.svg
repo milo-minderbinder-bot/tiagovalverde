@@ -47,7 +47,7 @@
         font-size="68" font-weight="800" letter-spacing="-2.2" fill="#ffffff">Tiago Valverde<tspan fill="#f35a43">.</tspan></text>
 
   <text x="72" y="208" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
-        font-size="21" fill="#c9d1d9">Evidence-backed AI delivery, data platforms, and a homelab.</text>
+        font-size="21" fill="#c9d1d9">Building practical software, writing it down, and racing bikes.</text>
 
   <text x="72" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
         font-size="14" fill="#8b98a5">tiagovalverde.com</text>
@@ -68,7 +68,7 @@
     <text x="20" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b98a5">
       <tspan fill="#f35a43">$</tspan> cat now.txt
     </text>
-    <text x="20" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e6edf3">AI-assisted delivery @ Electric Mind</text>
+    <text x="20" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e6edf3">AI Engineer @ Electric Mind</text>
 
     <text x="20" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b98a5">
       <tspan fill="#1d7ad9">~/</tspan> blog · guide · homelab · bikes
