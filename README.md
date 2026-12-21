@@ -18,7 +18,7 @@
 
 I'm an **AI Engineer in Toronto** with **10+ years** in software. I work on making AI-assisted delivery practical: getting agents into the software lifecycle without losing traceability or control.
 
-I write about what I'm learning and building: AI-supported delivery, data platforms, security workflows, and a homelab where I test things before trusting them.
+I write about what I'm learning and building: AI-supported delivery, data platforms, security workflows, and a homelab where I test things.
 
 ## 🔭 Recent work
 
