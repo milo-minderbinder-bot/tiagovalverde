@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/tiagocvalverde/">LinkedIn</a> ·
   <a href="https://x.com/tiago_valverde">X</a> ·
   <a href="https://www.instagram.com/tiagocvalverde/">Instagram</a> ·
-  <a href="https://www.youtube.com/@tvalverde">YouTube</a>
+  <a href="https://www.youtube.com/@tiago.valverde">YouTube</a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
