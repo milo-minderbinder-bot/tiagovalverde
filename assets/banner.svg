@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Tiago Valverde — AI Engineer in Toronto">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Tiago Valverde, AI Engineer in Toronto">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#14191f"/>
@@ -68,7 +68,7 @@
     <text x="20" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8b98a5">
       <tspan fill="#f35a43">$</tspan> cat now.txt
     </text>
-    <text x="20" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e6edf3">AI Engineer @ Electric Mind</text>
+    <text x="20" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#e6edf3">AI Engineer in Toronto</text>
 
     <text x="20" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b98a5">
       <tspan fill="#1d7ad9">~/</tspan> blog · guide · homelab · bikes
